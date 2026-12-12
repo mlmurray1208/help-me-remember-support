@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ — Help Me Remember</title>
+  <meta name="description" content="Get support, report bugs, and read frequently asked questions for Help Me Remember." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">Help Me Remember</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a class="active" href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Support</span>
+        <h1>Support &amp; Frequently Asked Questions</h1>
+        <p class="lead">
+          Having trouble, have a feature idea, or want to report a bug? We're happy to help.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Contact Support</h2>
+        <p>
+          Email us anytime at <a href="mailto:support@dig-creation.com"><strong>support@dig-creation.com</strong></a>.
+        </p>
+        <p class="meta">
+          <strong>Tip for faster bug fixes:</strong> Open <em>Help Me Remember</em> &rarr; <strong>Settings</strong> (<em>Siri &amp; Vaults</em> on iPhone/iPad, or <em>Settings &rarr; Support</em> on Mac) and tap <strong>Report a Bug</strong>. This opens your Mail app with non-personal technical details (app version, OS version, and on-device intelligence status)—never any vault names or wiki notes.
+        </p>
+        <div class="button-row">
+          <a class="button primary" href="mailto:support@dig-creation.com?subject=Help%20Me%20Remember%20Bug%20Report">Report a Bug via Email</a>
+          <a class="button" href="mailto:support@dig-creation.com?subject=Help%20Me%20Remember%20Feedback">Send Feedback</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <details open>
+          <summary>How does iCloud Drive sync work across iPhone, iPad, and Mac?</summary>
+          <p>
+            When you create a vault stored in iCloud Drive (or move an existing local vault to iCloud), Help Me Remember stores your Markdown pages inside your private iCloud Drive container. Your other devices signed into the same Apple Account automatically attach to shared vaults—you never need to manually import an iCloud vault as a copy.
+          </p>
+        </details>
+
+        <details>
+          <summary>What if I forget my PIN for an encrypted vault?</summary>
+          <p>
+            You can unlock an encrypted vault using the one-time <code>HMR-XXXX-…</code> Recovery Key generated when you enabled encryption. Because Help Me Remember is strictly local-first with zero backend servers, we never see or store your PIN or Recovery Key and cannot recover locked data if both are lost. Please save your Recovery Key in a secure password manager.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I still dictate notes while a vault is PIN-locked?</summary>
+          <p>
+            Yes. Locked vaults use Curve25519 public-key encryption to seal new captures into a write-only drop-box. Reading, browsing, searching, and graphing remain blocked until you unlock the vault, at which point queued captures are automatically unsealed and filed.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I back up or move a vault to another machine?</summary>
+          <p>
+            Open Settings (<em>Siri &amp; Vaults</em> on iOS/iPadOS or <em>File &rarr; Export Vault Archive</em> on Mac) and export a <code>.zip</code> archive. Both plaintext Markdown vaults and encrypted vaults can be exported and restored on another device—encrypted archives restore as locked vaults unlockable with the exact same PIN or Recovery Key.
+          </p>
+        </details>
+
+        <details>
+          <summary>How does the Apple Watch companion work?</summary>
+          <p>
+            Help Me Remember on Apple Watch works as a fast voice terminal paired with your iPhone. Vault lists sync automatically over WatchConnectivity. If your iPhone isn't immediately reachable, dictated notes are queued safely on your Watch and delivered once connection resumes. Answers from encrypted vaults are never cached on Apple Watch complications.
+          </p>
+        </details>
+
+        <details>
+          <summary>Why do I see "Heuristic Fallback" instead of Apple Intelligence?</summary>
+          <p>
+            Apple's on-device Foundation Models require a supported Apple Silicon device with Apple Intelligence enabled in System Settings. On devices where Apple Intelligence isn't enabled or available, Help Me Remember automatically uses its built-in deterministic fallback engine so you can still capture, search, and query your notes completely offline.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I permanently delete my data?</summary>
+          <p>
+            You can delete individual pages or entire vaults directly inside the app. Deleting an iCloud vault removes it from your iCloud Drive across devices; uninstalling the app removes local-only vaults stored on that device. Because we operate no servers, there is no remote account or cloud database to delete.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Help Me Remember</span>
+      <span>
+        <a href="index.html">Overview</a> &middot;
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="mailto:support@dig-creation.com">support@dig-creation.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

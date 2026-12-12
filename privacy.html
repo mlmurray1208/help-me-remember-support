@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Help Me Remember</title>
+  <meta name="description" content="Privacy Policy for Help Me Remember across iOS, iPadOS, watchOS, and macOS." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">Help Me Remember</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Privacy Policy</span>
+        <h1>Help Me Remember Privacy Policy</h1>
+        <p class="meta">Effective Date: December 11, 2026 &bull; Applies to iOS, iPadOS, watchOS, and macOS</p>
+      </section>
+
+      <article class="card">
+        <h2>Summary: Your Data Stays Yours</h2>
+        <p>
+          <strong>Help Me Remember</strong> is built to be strictly local-first and private by design.
+          We do not operate backend servers, we do not require user accounts, and we do not collect, store, read, sell, or share your personal information or wiki notes.
+        </p>
+
+        <h2>1. Data Collection</h2>
+        <p>
+          Help Me Remember collects <strong>no personal data</strong>, <strong>no usage analytics</strong>, and <strong>no advertising identifiers</strong>.
+          The app contains zero third-party analytics SDKs, crash-reporting SDKs, or cross-app tracking technologies.
+        </p>
+
+        <h2>2. Where Your Notes &amp; Vaults Are Stored</h2>
+        <ul>
+          <li>
+            <strong>Local-Only Vaults:</strong> Stored exclusively on your device within the app's local sandbox and App Group container (shared only among the Help Me Remember app, Share Extension, and system extensions on your device).
+          </li>
+          <li>
+            <strong>iCloud Drive Vaults (Optional):</strong> When you choose iCloud storage for a vault, your vault files are stored inside your own private Apple iCloud Drive container so they can sync across your Apple devices. Your iCloud data is governed by Apple's privacy policy and security controls; we have zero access to your iCloud container.
+          </li>
+          <li>
+            <strong>Apple Watch Companion:</strong> Communicates directly with your paired iPhone using Apple's local WatchConnectivity framework. Answers from PIN-locked/encrypted vaults are never persisted on Apple Watch or shown on Watch widgets/complications.
+          </li>
+        </ul>
+
+        <h2>3. On-Device Intelligence, Speech Recognition &amp; Camera OCR</h2>
+        <p>
+          All note filing, wiki summarization, question answering, Vision text recognition (OCR), and in-app speech recognition run <strong>on-device</strong> using Apple's native frameworks. Your notes, photos, documents, and voice recordings are never sent to third-party AI APIs or external developer servers.
+        </p>
+        <p>
+          When you invoke Help Me Remember through Siri or App Shortcuts, Apple processes the Siri request under your device's Apple Siri &amp; Dictation settings before delivering the transcribed text to the app on your device.
+        </p>
+
+        <h2>4. Encryption &amp; PIN-Locked Vaults</h2>
+        <p>
+          If you enable PIN protection on a vault, Help Me Remember encrypts pages, indexes, audit logs, and inbox items at rest using <strong>AES-256-GCM</strong> with keys protected by your PIN (PBKDF2-SHA256) and a one-time Recovery Key. Captures added while a vault is locked are sealed with <strong>Curve25519</strong> public-key encryption until you unlock the vault. Because keys never leave your devices, we cannot view your encrypted data or recover a forgotten PIN or Recovery Key.
+        </p>
+
+        <h2>5. Permissions Used by the App</h2>
+        <ul>
+          <li><strong>Microphone &amp; Speech Recognition:</strong> Used only when you actively dictate a note or voice question.</li>
+          <li><strong>Camera &amp; Photo Library / Share Sheet:</strong> Used only when you scan text or explicitly share images, PDFs, or text into a vault.</li>
+          <li><strong>Siri &amp; App Intents:</strong> Used only to let you capture notes or ask your wiki hands-free.</li>
+        </ul>
+
+        <h2>6. Support Emails &amp; Voluntary Communications</h2>
+        <p>
+          If you choose to email us at <a href="mailto:support@dig-creation.com">support@dig-creation.com</a> (or use the optional in-app <em>Report a Bug</em> / <em>Send Feedback</em> button), your email client sends us only what you choose to include in that message—such as your email address, your description, and optional non-personal technical diagnostics (app version, OS version, and on-device intelligence availability). We use this information solely to respond to your support request and improve the app, and we never sell or share it with third parties for marketing.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Help Me Remember does not knowingly collect any personal information from anyone, including children under 13 (or the applicable age of digital consent in your jurisdiction).
+        </p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>
+          If we ever update this Privacy Policy, we will post the revised version at this URL and update the Effective Date above.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or Help Me Remember, please email
+          <a href="mailto:support@dig-creation.com">support@dig-creation.com</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Help Me Remember</span>
+      <span>
+        <a href="index.html">Overview</a> &middot;
+        <a href="support.html">Support &amp; FAQ</a> &middot;
+        <a href="mailto:support@dig-creation.com">support@dig-creation.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
